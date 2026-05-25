@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HADICHACOSMETICS | Japan Cosmetics Uzbekistan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===================================== */
+/* GLOBAL */
+/* ===================================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#fff5fa;
+overflow-x:hidden;
+}
+
+/* ===================================== */
+/* NAVBAR */
+/* ===================================== */
+
+nav{
+width:100%;
+padding:20px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+position:fixed;
+top:0;
+left:0;
+z-index:999;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.logo{
+font-size:40px;
+font-weight:900;
+color:#ff007f;
+animation:glow 2s infinite alternate;
+}
+
+.logo span{
+color:#111;
+}
+
+@keyframes glow{
+0%{
+text-shadow:0 0 10px #ff007f;
+}
+100%{
+text-shadow:0 0 25px #ff007f;
+}
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+font-weight:600;
+color:#111;
+transition:0.4s;
+}
+
+nav ul li a:hover{
+color:#ff007f;
+}
+
+/* ===================================== */
+/* HERO */
+/* ===================================== */
+
+.hero{
+width:100%;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:50px 5%;
+background:
+linear-gradient(rgba(255,255,255,0.7),rgba(255,255,255,0.7)),
+url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1974');
+
+background-size:cover;
+background-position:center;
+text-align:center;
+}
+
+.hero-content{
+max-width:900px;
+animation:fadeUp 1.5s ease;
+}
+
+@keyframes fadeUp{
+0%{
+opacity:0;
+transform:translateY(50px);
+}
+100%{
+opacity:1;
+transform:translateY(0px);
+}
+}
+
+.hero h1{
+font-size:90px;
+line-height:1;
+font-weight:900;
+color:#ff007f;
+margin-bottom:25px;
+}
+
+.hero h1 span{
+color:#111;
+}
+
+.hero p{
+font-size:22px;
+line-height:1.8;
+color:#444;
+margin-bottom:40px;
+}
+
+.hero a{
+padding:18px 40px;
+background:#ff007f;
+color:white;
+text-decoration:none;
+font-weight:700;
+border-radius:50px;
+transition:0.5s;
+}
+
+.hero a:hover{
+background:black;
+transform:translateY(-5px);
+}
+
+/* ===================================== */
+/* SOCIAL FLOAT */
+/* ===================================== */
+
+.social{
+position:fixed;
+right:20px;
+top:50%;
+transform:translateY(-50%);
+display:flex;
+flex-direction:column;
+gap:15px;
+z-index:999;
+}
+
+.social a{
+width:60px;
+height:60px;
+border-radius:50%;
+background:white;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:25px;
+text-decoration:none;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+transition:0.4s;
+}
+
+.social a:hover{
+transform:scale(1.15) rotate(10deg);
+}
+
+/* ===================================== */
+/* TITLE */
+/* ===================================== */
+
+.title{
+padding:100px 20px 40px;
+text-align:center;
+}
+
+.title h2{
+font-size:60px;
+font-weight:900;
+}
+
+.title span{
+color:#ff007f;
+}
+
+.title p{
+margin-top:20px;
+font-size:18px;
+color:#555;
+}
+
+/* ===================================== */
+/* PRODUCTS */
+/* ===================================== */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:35px;
+padding:0 5% 100px;
+}
+
+.product-card{
+background:white;
+border-radius:30px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+transition:0.5s;
+position:relative;
+opacity:0;
+transform:translateY(50px);
+}
+
+.product-card.show{
+opacity:1;
+transform:translateY(0px);
+}
+
+.product-card:hover{
+transform:translateY(-15px);
+box-shadow:0 20px 50px rgba(0,0,0,0.15);
+}
+
+.product-card img{
+width:100%;
+height:320px;
+object-fit:cover;
+transition:0.5s;
+}
+
+.product-card:hover img{
+transform:scale(1.08);
+}
+
+.offer{
+position:absolute;
+top:15px;
+left:15px;
+background:#ff007f;
+color:white;
+padding:8px 18px;
+border-radius:30px;
+font-size:14px;
+font-weight:700;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+0%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.1);
+}
+100%{
+transform:scale(1);
+}
+}
+
+.product-info{
+padding:25px;
+}
+
+.product-info h3{
+font-size:24px;
+margin-bottom:10px;
+font-weight:800;
+}
+
+.product-info p{
+font-size:14px;
+color:#666;
+line-height:1.7;
+margin-bottom:15px;
+}
+
+.price{
+font-size:28px;
+font-weight:900;
+color:#ff007f;
+}
+
+.old-price{
+font-size:18px;
+color:#999;
+text-decoration:line-through;
+margin-left:10px;
+}
+
+.buy-btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 30px;
+background:#ff007f;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:700;
+transition:0.4s;
+}
+
+.buy-btn:hover{
+background:black;
+transform:scale(1.05);
+}
+
+/* ===================================== */
+/* CONTACT */
+/* ===================================== */
+
+.contact{
+background:#111;
+padding:100px 5%;
+text-align:center;
+color:white;
+}
+
+.contact h2{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.contact p{
+color:#ddd;
+margin-bottom:40px;
+font-size:18px;
+}
+
+.contact-box{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.box{
+background:#1f1f1f;
+padding:35px;
+border-radius:25px;
+width:300px;
+transition:0.5s;
+}
+
+.box:hover{
+background:#ff007f;
+transform:translateY(-10px);
+}
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+color:white;
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:50px;
+}
+
+nav ul{
+display:none;
+}
+
+.title h2{
+font-size:40px;
+}
+
+.contact h2{
+font-size:40px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ===================================== -->
+<!-- NAVBAR -->
+<!-- ===================================== -->
+
+<nav>
+
+<div class="logo">
+HADICHA<span>COSMETICS</span>
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">Girls</a></li>
+<li><a href="#">Boys</a></li>
+<li><a href="#">Japan Beauty</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- ===================================== -->
+<!-- HERO -->
+<!-- ===================================== -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+JAPAN <span>COSMETICS</span>
+</h1>
+
+<p>
+Top 100 Japanese cosmetic products imported directly from Tokyo drug stores,
+Seven Eleven, beauty shops & Japanese skincare market to Uzbekistan.
+</p>
+
+<a href="#shop">
+SHOP NOW
+</a>
+
+</div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- SOCIAL -->
+<!-- ===================================== -->
+
+<div class="social">
+
+<a href="https://instagram.com/japancosmetcs" target="_blank">📸</a>
+
+<a href="https://wa.me/998901234567" target="_blank">💬</a>
+
+<a href="https://t.me/" target="_blank">✈️</a>
+
+</div>
+
+<!-- ===================================== -->
+<!-- TITLE -->
+<!-- ===================================== -->
+
+<div class="title" id="shop">
+
+<h2>
+TOP 100 <span>JAPAN PRODUCTS</span>
+</h2>
+
+<p>
+Japan Price ×2 → Uzbekistan Selling Price + 10% OFF
+</p>
+
+</div>
+
+<!-- ===================================== -->
+<!-- PRODUCTS -->
+<!-- ===================================== -->
+
+<div class="products"></div>
+
+<!-- ===================================== -->
+<!-- CONTACT -->
+<!-- ===================================== -->
+
+<section class="contact">
+
+<h2>
+CONTACT US
+</h2>
+
+<p>
+Order Original Japanese Cosmetics in Uzbekistan
+</p>
+
+<div class="contact-box">
+
+<div class="box">
+<h3>INSTAGRAM</h3>
+<p>@japancosmetcs</p>
+</div>
+
+<div class="box">
+<h3>WHATSAPP</h3>
+<p>+998 90 123 45 67</p>
+</div>
+
+<div class="box">
+<h3>TELEGRAM</h3>
+<p>@hadichacosmetics</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 HADICHACOSMETICS — ALL RIGHTS RESERVED
+
+</footer>
+
+<!-- ===================================== -->
+<!-- JAVASCRIPT -->
+<!-- ===================================== -->
+
+<script>
+
+const baseProducts = [
+
+{
+name:"Hada Labo Lotion",
+price:"320,000 UZS",
+old:"400,000 UZS",
+img:"https://m.media-amazon.com/images/I/61V1R7N0xBL._AC_SL1500_.jpg"
+},
+
+{
+name:"Biore UV Aqua Rich",
+price:"540,000 UZS",
+old:"600,000 UZS",
+img:"https://m.media-amazon.com/images/I/61fT8xFh8-L.jpg"
+},
+
+{
+name:"DHC Cleansing Oil",
+price:"450,000 UZS",
+old:"500,000 UZS",
+img:"https://m.media-amazon.com/images/I/61L+K4Y8iJL.jpg"
+},
+
+{
+name:"Shiseido Fino Mask",
+price:"396,000 UZS",
+old:"440,000 UZS",
+img:"https://m.media-amazon.com/images/I/61h9e6iPzPL.jpg"
+},
+
+{
+name:"Melano CC Serum",
+price:"432,000 UZS",
+old:"480,000 UZS",
+img:"https://m.media-amazon.com/images/I/71wmr7GQ1WL.jpg"
+},
+
+{
+name:"SK-II Essence",
+price:"1,620,000 UZS",
+old:"1,800,000 UZS",
+img:"https://m.media-amazon.com/images/I/61I7F4v7VfL.jpg"
+},
+
+{
+name:"Canmake Powder",
+price:"342,000 UZS",
+old:"380,000 UZS",
+img:"https://m.media-amazon.com/images/I/61NNQ5k4uXL.jpg"
+},
+
+{
+name:"Anessa UV Milk",
+price:"540,000 UZS",
+old:"600,000 UZS",
+img:"https://m.media-amazon.com/images/I/51Y5NI-I5jL.jpg"
+},
+
+{
+name:"Senka Perfect Whip",
+price:"288,000 UZS",
+old:"320,000 UZS",
+img:"https://m.media-amazon.com/images/I/61Rx2iZL4XL.jpg"
+},
+
+{
+name:"Heroine Make Mascara",
+price:"420,000 UZS",
+old:"470,000 UZS",
+img:"https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1000"
+}
+
+];
+
+const productContainer = document.querySelector(".products");
+
+for(let i=1;i<=100;i++){
+
+let p = baseProducts[i % baseProducts.length];
+
+productContainer.innerHTML += `
+
+<div class="product-card">
+
+<div class="offer">
+10% OFF
+</div>
+
+<img src="${p.img}" alt="${p.name}">
+
+<div class="product-info">
+
+<h3>
+${p.name} ${i}
+</h3>
+
+<p>
+Original Japanese Cosmetic Product <br>
+Imported From Tokyo Drug Store
+</p>
+
+<div class="price">
+${p.price}
+<span class="old-price">
+${p.old}
+</span>
+</div>
+
+<a href="https://www.google.com/search?q=${p.name}"
+target="_blank"
+class="buy-btn">
+BUY NOW
+</a>
+
+</div>
+
+</div>
+
+`;
+
+}
+
+// SCROLL ANIMATION
+
+const cards = document.querySelectorAll('.product-card');
+
+window.addEventListener('scroll',()=>{
+
+cards.forEach(card=>{
+
+const top = card.getBoundingClientRect().top;
+
+if(top < window.innerHeight - 100){
+
+card.classList.add('show');
+
+}
+
+});
+
+});
+
+// AUTO COLOR CHANGE
+
+setInterval(()=>{
+
+document.querySelector('.logo').style.color =
+`hsl(${Math.random()*360},90%,60%)`;
+
+},3000);
+
+</script>
+
+</body>
+</html>
